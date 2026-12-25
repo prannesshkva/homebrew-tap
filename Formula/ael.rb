@@ -3,8 +3,8 @@ class Ael < Formula
 
   desc "Universal Hybrid Frontier Context & API Accelerator powered by ISOM-R2"
   homepage "https://github.com/prannesshkva/ael"
-  url "https://files.pythonhosted.org/packages/0e/cd/49c0e2e81cd86054823078863fe71fe0b84e87c14670e07f87d1a8f47874/ael_engine-2.0.0.tar.gz"
-  sha256 "24dba494a1dad8474e7f1a3a7e4317a62fc914009c64a5f8aab950dd9ef86746"
+  url "https://files.pythonhosted.org/packages/99/03/f05f6ac283392c0f146019e33e81bd707c742c97038e269e9f99fda91185/ael_engine-2.0.1.tar.gz"
+  sha256 "4ae37b52a5d95a14c73a8642090b74f159eda8bc9d3e747f917fdf68904854f6"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.11"
@@ -17,6 +17,6 @@ class Ael < Formula
 
   test do
     output = shell_output("#{bin}/ael info")
-    assert_match "2.0.0", output
+    assert_match "2.0.1", output
   end
 end
